@@ -1,0 +1,8 @@
+<resources>
+    <strings>
+        <string id="AppName">HR Zone Alerts</string>
+    </strings>
+    <drawables>
+        <bitmap id="LauncherIcon" filename="icon.svg"/>
+    </drawables>
+</resources>
