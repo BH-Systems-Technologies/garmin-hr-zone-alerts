@@ -95,4 +95,4 @@ To try another round watch, add its ID to `manifest.xml` and build with that ID.
 
 [AGPL-3.0](LICENSE). You can use, change and share it. If you share a changed version, or let people use one over a network, you have to share your source code under the same license.
 
-This project isn't connected to Garmin. Garmin and Forerunner are their names.
+This project isn't connected to Garmin. Garmin and Forerunner are Garmin's trademarks.
